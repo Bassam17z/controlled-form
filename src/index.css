@@ -1,0 +1,277 @@
+.header {
+  text-align: center;
+  padding: 1rem;
+  background-color: #ffffff; /* soft pastel */
+  border-bottom: 2px solid #ffffff;
+}
+.header-title {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #d64933;
+  margin-bottom: 0.5rem;
+}
+.header-logo {
+  width: 80px;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+/* form container box */
+.form-container {
+  max-width: 420px; /* controls overall width */
+  margin: 2rem auto; /* centers the box */
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 2px solid #ffd0df; /* pastel border */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+/* adjust title inside the form */
+.form-container h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.form-container p {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 1.2rem;
+}
+
+/* wrapper for each input+label */
+.input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.9rem;
+  text-align: left; /* labels align left inside box */
+}
+
+/* labels */
+.input-field label {
+  font-weight: 600;
+  color: #5f1d47;
+  font-size: 0.85rem;
+}
+
+/* inputs */
+.input-field input {
+  padding: 0.5rem 0.7rem; /* smaller height */
+  border: 1.5px solid #ffd0df;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 85%;
+  max-width: 100%; /* keeps them inside the box */
+}
+
+/* hover effect */
+.input-field input:hover {
+  border-color: #f497b6;
+}
+
+/* focus effect */
+.input-field input:focus {
+  border-color: #e74c88;
+  box-shadow: 0 0 0 2px rgba(231, 76, 136, 0.25);
+}
+
+/* error state */
+.input-field input.input-error {
+  border-color: #e63946;
+  background: #ffe5e9;
+}
+
+.input-field .error {
+  color: #e63946;
+  font-size: 0.75rem;
+  margin-top: 0.2rem;
+}
+/* grid row for paired inputs */
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem; /* spacing between the two columns */
+}
+.textarea {
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid #ffd0df;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.9rem;
+  resize: vertical; /* let user expand downwards */
+  min-height: 80px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.textarea:hover {
+  border-color: #f497b6;
+}
+
+.textarea:focus {
+  border-color: #e74c88;
+  box-shadow: 0 0 0 2px rgba(231, 76, 136, 0.25);
+}
+/* dropdown styles */
+.select {
+  padding: 0.5rem 0.7rem;
+  border: 1.5px solid #ffd0df;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  appearance: none; /* hides default arrow on most browsers */
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%23e74c88' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+  background-size: 1rem;
+}
+
+.select:hover {
+  border-color: #f497b6;
+}
+
+.select:focus {
+  border-color: #e74c88;
+  box-shadow: 0 0 0 2px rgba(231, 76, 136, 0.25);
+}
+.checkbox-group {
+  border: 1.5px solid #ffd0df;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-top: 1rem;
+}
+
+.checkbox-group legend {
+  font-weight: 600;
+  color: #5f1d47;
+  padding: 0 0.4rem;
+  font-size: 0.9rem;
+}
+
+/* individual checkboxes */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.checkbox input[type="checkbox"] {
+  accent-color: #e74c88; /* modern browsers */
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+/* checkbox group container */
+.checkbox-group {
+  border: 1.5px solid #ffd0df;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin-top: 1rem;   /* shifts it down */
+}
+
+/* legend text */
+.checkbox-group legend {
+  font-weight: 600;
+  color: #5f1d47;
+  padding: 0 0.4rem;
+  font-size: 0.9rem;
+}
+
+/* individual checkboxes */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* space above standalone checkbox (like terms) */
+.checkbox:not(:first-child) {
+  margin-top: 1rem;   /* pushes it down a bit */
+}
+
+/* modern pink accent for the box */
+.checkbox input[type="checkbox"] {
+  accent-color: #e74c88;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+/* base button */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform 0.08s ease, filter 0.15s ease;
+  border: none;
+}
+
+/* primary button (submit) */
+.btn-primary {
+  background: linear-gradient(180deg, #f497b6, #e74c88);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* outline button (reset) */
+.btn-outline {
+  background: #fff;
+  border: 2px solid #e74c88;
+  color: #e74c88;
+}
+
+.btn-outline:hover {
+  background: #ffe6ef;
+}
+
+/* disabled state (for future logic) */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end; /* push buttons to the right */
+  gap: 0.75rem;              /* spacing between them */
+  margin-top: 1rem;
+}
+.error {
+  color: #d93025;       /* soft red */
+  font-size: 0.9rem;   /* small text (12px if base is 16px) */
+  margin-top: 0.25rem;  /* small gap under the input */
+  font-weight: 400;     /* regular weight, not too bold */
+}
+input.error-field {
+  outline: none;
+  box-shadow: 0 0 0 1px #d93025;
+}
